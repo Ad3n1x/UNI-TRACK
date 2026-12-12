@@ -1,0 +1,31 @@
+name: Refresh dependency lockfile
+
+on:
+  push:
+    branches: [fix-checks-and-release]
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix-checks-and-release
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Regenerate lockfile from audited overrides
+        run: npm install --package-lock-only --ignore-scripts --no-audit
+      - name: Commit refreshed lockfile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package-lock.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh lockfile with patched dependencies"
+            git push origin HEAD:fix-checks-and-release
+          fi
