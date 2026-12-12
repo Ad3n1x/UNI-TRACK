@@ -281,3 +281,7 @@ body{min-width:320px}
 button,a,input,select,textarea{ -webkit-tap-highlight-color:transparent }
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(53,104,232,.48);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Global mobile overflow and touch feedback */
+html,body,#root{width:100%;min-width:320px;max-width:100%;overflow-x:clip}img,svg,video,canvas{max-width:100%}
+@media(hover:none),(pointer:coarse){button,a,[role="button"],input,select,textarea{touch-action:manipulation}button,a,[role="button"]{-webkit-tap-highlight-color:transparent}button:active,a:active,[role="button"]:active{filter:brightness(.97)}}
