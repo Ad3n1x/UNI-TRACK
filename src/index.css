@@ -273,3 +273,11 @@ img, svg { max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   .ut-route-loading-mark { animation: none; }
 }
+
+
+/* Shared accessibility and responsive polish. */
+html{scroll-padding-top:88px}
+body{min-width:320px}
+button,a,input,select,textarea{ -webkit-tap-highlight-color:transparent }
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(53,104,232,.48);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

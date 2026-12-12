@@ -733,3 +733,16 @@
   color: #315eea !important;
   opacity: .08 !important;
 }
+
+
+/* Workspace finish — predictable controls, clearer hierarchy and responsive surfaces. */
+.ut-workspace .glass-card{backdrop-filter:saturate(115%);-webkit-backdrop-filter:saturate(115%)}
+.ut-workspace .btn,.ut-workspace button{transition:background-color .16s ease,border-color .16s ease,box-shadow .16s ease,transform .16s ease}
+.ut-workspace .btn:focus-visible,.ut-workspace button:focus-visible,.ut-workspace a:focus-visible,.ut-workspace input:focus-visible,.ut-workspace select:focus-visible{outline:3px solid rgba(79,117,239,.48)!important;outline-offset:3px}
+.ut-workspace .tracker-card-item{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.ut-workspace .tracker-card-item:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(25,42,75,.09)!important}
+.ut-workspace .ut-metric-card{transition:transform .18s ease,box-shadow .18s ease}
+.ut-workspace .ut-metric-card:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(28,48,86,.085)!important}
+@media(max-width:575.98px){.ut-workspace .glass-card{border-radius:18px!important}.ut-trackers-heading{flex-wrap:wrap}.ut-trackers-heading>*{min-width:0}}
+@media(hover:none){.ut-workspace .tracker-card-item:hover,.ut-workspace .ut-metric-card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.ut-workspace .btn,.ut-workspace button,.ut-workspace .tracker-card-item,.ut-workspace .ut-metric-card{transition:none!important}}
