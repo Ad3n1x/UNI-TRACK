@@ -60,3 +60,31 @@
           @media(max-width:850px){.ut-hero{gap:34px;padding:50px 0 60px}.ut-feature-grid{grid-template-columns:repeat(2,1fr)}.ut-privacy{grid-template-columns:1fr;gap:22px}}
           @media(max-width:620px){.ut-wrap{width:min(calc(100% - 30px),520px)}.ut-nav{height:72px}.ut-navlinks{display:none}.ut-brand img{width:34px;height:34px}.ut-actions{gap:7px}.ut-btn{padding:11px 12px;font-size:12px}.ut-hero{grid-template-columns:1fr;padding:40px 0 52px;gap:38px}.ut-hero h1{font-size:45px;letter-spacing:-2.5px}.ut-lead{font-size:14px}.ut-preview{padding:17px}.ut-feature-grid{gap:10px}.ut-feature{padding:17px;min-height:190px}.ut-privacy{padding:22px}.ut-privacy-points{grid-template-columns:1fr}.ut-bottom{align-items:flex-start;flex-direction:column;margin-top:38px}}
           @media(prefers-reduced-motion:reduce){.ut-btn{transition:none}.ut-btn:hover{transform:none}}
+
+
+/* UNI-TRACK visual refinement — calm Swiss-inspired hierarchy and accessible surfaces. */
+.ut-shell{background:radial-gradient(ellipse at 88% 4%,rgba(49,94,234,.09),transparent 32%),radial-gradient(ellipse at 5% 36%,rgba(30,160,145,.055),transparent 30%),#f6f8fc}
+.ut-nav{min-height:82px}
+.ut-brand{min-width:0}
+.ut-navlinks a{position:relative;padding-block:9px}
+.ut-navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:2px;background:#315eea;transition:right .2s ease}
+.ut-navlinks a:hover:after{right:0}
+.ut-btn{min-height:46px;border-radius:12px;box-shadow:none}
+.ut-btn-primary{box-shadow:0 10px 24px rgba(49,94,234,.18)}
+.ut-btn-quiet{background:rgba(255,255,255,.82)}
+.ut-hero{padding-top:clamp(58px,7vw,90px);padding-bottom:clamp(62px,8vw,96px)}
+.ut-hero h1{max-width:680px;text-wrap:balance}
+.ut-preview{border-radius:26px;box-shadow:0 30px 80px rgba(24,45,88,.12),0 2px 8px rgba(24,45,88,.04)}
+.ut-preview:before{border-radius:28px;background:linear-gradient(135deg,#e8efff,#eaf7f5)}
+.ut-stat{border-radius:15px;background:linear-gradient(145deg,#fff,#fafbff)}
+.ut-progress{border-radius:16px}
+.ut-feature{border-radius:18px;box-shadow:0 8px 22px rgba(24,45,88,.025);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.ut-feature:hover{transform:translateY(-3px);border-color:#cbd8fb;box-shadow:0 16px 34px rgba(24,45,88,.075)}
+.ut-feature-icon{border-radius:13px}
+.ut-privacy{border-radius:24px;box-shadow:0 22px 55px rgba(17,39,70,.13)}
+.ut-privacy-point{border-radius:14px}
+.ut-bottom{padding-bottom:48px}
+.ut-btn:focus-visible,.ut-nav a:focus-visible,.ut-footer a:focus-visible{outline:3px solid rgba(49,94,234,.5);outline-offset:4px}
+@media(max-width:850px){.ut-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:620px){.ut-nav{min-height:70px}.ut-hero{grid-template-columns:minmax(0,1fr);padding-top:42px}.ut-hero h1{font-size:clamp(40px,11vw,50px);letter-spacing:-2.6px}.ut-preview{margin-inline:2px}.ut-feature{min-height:0}.ut-bottom{padding-bottom:34px}}
+@media(prefers-reduced-motion:reduce){.ut-feature,.ut-navlinks a:after{transition:none}.ut-feature:hover{transform:none}}
