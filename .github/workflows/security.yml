@@ -23,6 +23,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Verify patched dependency versions
+        run: npm ls cross-spawn minimatch
       - name: Dependency audit (known vulnerabilities must be reviewed)
         run: npm audit --audit-level=high
 
@@ -35,5 +37,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Verify patched dependency versions
+        run: npm ls cross-spawn minimatch
       - run: npm run lint
       - run: npm run build
